@@ -8,7 +8,8 @@ Whether you're a final-year PhD student, a postdoc, or simply exploring what com
 
 | Date and Time| Workshop Registration links| Format |
 |---|---|---|
-| 03 December 15:00 to 17: 00 | [Turning Your PhD Into a Career Advantage](https://www.eventbrite.de/e/turning-your-phd-into-a-career-advantage-tickets-2004122469255?aff=oddtdtcreator)  | Online
+| 18 January 2027 15:00 to 17: 00 |   | Online
+| 03 December 2026 15:00 to 17: 00 | [Turning Your PhD Into a Career Advantage](https://www.eventbrite.de/e/turning-your-phd-into-a-career-advantage-tickets-2004122469255?aff=oddtdtcreator)  | Online
 
 ## ⚪ Past Workshops
 
