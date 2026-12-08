@@ -9,6 +9,7 @@ Whether you're a final-year PhD student, a postdoc, or simply exploring what com
 | Date and Time| Workshop Registration links| Format |
 |---|---|---|
 | 18 January 2027  17: 00 to 19:00 |   | Online
+| 8 Feburary 2027  17: 00 to 19:00 |   | Online
 
 ## ⚪ Past Workshops
 
